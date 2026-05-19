@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato — BASE Estruturas</title>
+<meta name="description" content="Solicite um orçamento de projeto estrutural. Atendemos em Porto Alegre/RS e em todo o estado do RS e SC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/servicos.css">
+<link rel="stylesheet" href="assets/css/contato.css">
+<link rel="icon" type="image/png" href="assets/img/logo/logo.png">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo-link">
+    <img src="assets/img/logo/logo_white.png" alt="BASE Estruturas" class="logo-light">
+    <img src="assets/img/logo/logo.png" alt="BASE Estruturas" class="logo-dark">
+  </a>
+  <button class="menu-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="site-nav">
+    <a href="index.html">Início</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="projetos.html">Projetos</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="contato.html" class="nav-cta">Contato</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="text-mono fade-up">Contato / Orçamento</div>
+    <h1 class="fade-up d1">
+      Vamos<br>
+      <em>conversar</em>?
+    </h1>
+    <p class="page-lead fade-up d2">
+      Conte sobre seu projeto e respondemos em até 1 dia útil. Atendemos empreendimentos em todo o RS e SC.
+    </p>
+  </div>
+</section>
+
+<!-- CONTATO PRINCIPAL -->
+<section class="section">
+  <div class="section-inner contato-grid">
+
+    <!-- Form -->
+    <div class="contato-form-wrap fade-up">
+      <div class="form-header">
+        <span class="text-mono">01 / Solicite um orçamento</span>
+        <h2>Envie sua mensagem.</h2>
+        <p>O formulário abre uma conversa pré-preenchida no WhatsApp. Resposta no mesmo dia útil.</p>
+      </div>
+
+      <form id="contact-form" class="contato-form" novalidate>
+        <div class="form-row">
+          <label>
+            <span>Nome *</span>
+            <input type="text" name="nome" required placeholder="Seu nome completo">
+          </label>
+        </div>
+
+        <div class="form-row form-row-2">
+          <label>
+            <span>E-mail *</span>
+            <input type="email" name="email" required placeholder="seu@email.com">
+          </label>
+          <label>
+            <span>Telefone</span>
+            <input type="tel" name="telefone" placeholder="(00) 00000-0000">
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Tipo de projeto *</span>
+            <select name="tipo" required>
+              <option value="">Selecione uma opção</option>
+              <option value="Edifício residencial multifamiliar">Edifício residencial multifamiliar</option>
+              <option value="Casa de alto padrão">Casa de alto padrão</option>
+              <option value="Edifício comercial">Edifício comercial</option>
+              <option value="Galpão industrial">Galpão industrial</option>
+              <option value="Área condominial / clube">Área condominial / clube</option>
+              <option value="Reforma / ampliação">Reforma / ampliação</option>
+              <option value="Laudo técnico">Laudo técnico</option>
+              <option value="Estudo de viabilidade">Estudo de viabilidade</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Mensagem *</span>
+            <textarea name="mensagem" rows="6" required placeholder="Conte sobre o projeto: localização, metragem aproximada, prazo desejado, arquitetura envolvida..."></textarea>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-dark btn-full">
+          Enviar via WhatsApp <span class="btn-arrow">→</span>
+        </button>
+
+        <p class="form-note">Ao enviar, você será redirecionado ao WhatsApp com a mensagem pronta.</p>
+      </form>
+    </div>
+
+    <!-- Info ao lado -->
+    <aside class="contato-info fade-up d1">
+      <div class="info-block">
+        <span class="text-mono">02 / Canais diretos</span>
+        <h3>Fale direto.</h3>
+      </div>
+
+      <a href="https://wa.me/5551997454974?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20BASE%20Estruturas." target="_blank" class="info-card">
+        <div class="info-card-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </div>
+        <div class="info-card-content">
+          <span>WhatsApp</span>
+          <strong>(51) 99745-4974</strong>
+        </div>
+        <span class="info-card-arrow">→</span>
+      </a>
+
+      <a href="mailto:engenharia@baseest.com" class="info-card">
+        <div class="info-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div class="info-card-content">
+          <span>E-mail</span>
+          <strong>engenharia@baseest.com</strong>
+        </div>
+        <span class="info-card-arrow">→</span>
+      </a>
+
+      <a href="https://instagram.com/base_estruturas" target="_blank" class="info-card">
+        <div class="info-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </div>
+        <div class="info-card-content">
+          <span>Instagram</span>
+          <strong>@base_estruturas</strong>
+        </div>
+        <span class="info-card-arrow">→</span>
+      </a>
+
+      <div class="info-block info-secondary">
+        <span class="text-mono">03 / Localização</span>
+        <h3>Onde estamos.</h3>
+        <p><strong>Porto Alegre · Rio Grande do Sul</strong><br>Atendemos projetos em RS, SC e demais estados sob demanda.</p>
+      </div>
+
+      <a href="assets/downloads/portfolio-base-estruturas.pdf" download class="info-card info-card-download">
+        <div class="info-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </div>
+        <div class="info-card-content">
+          <span>Material institucional</span>
+          <strong>Baixar portfólio (PDF)</strong>
+        </div>
+        <span class="info-card-arrow">↓</span>
+      </a>
+    </aside>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-paper">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="section-number fade-up">04 / Dúvidas frequentes</span>
+      <div>
+        <h2 class="section-title fade-up d1">Perguntas <em>comuns</em>.</h2>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item fade-up">
+        <summary>Como funciona o processo de orçamento?</summary>
+        <div class="faq-content">
+          <p>Após o primeiro contato, solicitamos informações básicas do projeto (arquitetura preliminar, localização, sondagem se disponível). Em até 1 dia útil retornamos com uma proposta técnica e comercial.</p>
+        </div>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Qual o prazo médio de entrega de um projeto estrutural?</summary>
+        <div class="faq-content">
+          <p>O prazo depende da complexidade e porte do empreendimento, mas em geral trabalhamos com duas etapas: entrega preliminar (com quantitativos) e entrega final. Ambas são acordadas em cronograma específico no início do projeto.</p>
+        </div>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Vocês trabalham com BIM em todos os projetos?</summary>
+        <div class="faq-content">
+          <p>Sim. Entregamos 100% dos projetos em plataforma BIM, com modelo estrutural completo, compatibilizações e arquivos prontos para o canteiro de obras.</p>
+        </div>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Atendem fora do Rio Grande do Sul?</summary>
+        <div class="faq-content">
+          <p>Sim. Temos projetos executados em Santa Catarina (Laguna, Tubarão, Criciúma, Balneário Rincão) e atendemos demais estados sob demanda.</p>
+        </div>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Trabalham com escritórios de arquitetura parceiros?</summary>
+        <div class="faq-content">
+          <p>Trabalhamos em parceria com diversos escritórios de arquitetura renomados — Stemmer Rodrigues, OSPA, Studio Ronaldo Rezende, ZBL, entre outros. Também atendemos arquitetos independentes e clientes diretos.</p>
+        </div>
+      </details>
+
+      <details class="faq-item fade-up">
+        <summary>Fazem laudos e pareceres técnicos?</summary>
+        <div class="faq-content">
+          <p>Sim. Realizamos laudos técnicos para patologias estruturais, avaliação de capacidade portante, ATP (Avaliação Técnica de Projeto) e pareceres para edificações existentes.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/img/logo/logo_white.png" alt="BASE Estruturas">
+      <p>Engenharia estrutural para empreendimentos residenciais, comerciais e industriais.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="mailto:engenharia@baseest.com">engenharia@baseest.com</a></li>
+        <li><a href="https://wa.me/5551997454974" target="_blank">(51) 99745-4974</a></li>
+        <li><a href="https://instagram.com/base_estruturas" target="_blank">@base_estruturas</a></li>
+        <li><a href="assets/downloads/portfolio-base-estruturas.pdf" download>↓ Portfólio (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 BASE Estruturas. Todos os direitos reservados.</span>
+    <span>Porto Alegre / RS · Brasil</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/5551997454974?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20BASE%20Estruturas." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

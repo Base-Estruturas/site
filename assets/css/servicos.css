@@ -1,0 +1,228 @@
+/* ============================================
+   PAGE HERO (compartilhado entre páginas internas)
+   ============================================ */
+
+.page-hero {
+  padding: 200px var(--side-pad) 100px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--concrete-dark);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../img/hero/concreto_bg.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.page-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 7vw, 88px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin-top: 20px;
+  max-width: 18ch;
+}
+
+.page-hero h1 em {
+  font-style: normal;
+  color: var(--gray-500);
+}
+
+.page-lead {
+  font-size: clamp(17px, 1.5vw, 21px);
+  color: var(--gray-700);
+  max-width: 62ch;
+  margin-top: 28px;
+  line-height: 1.55;
+}
+
+/* ============================================
+   LISTA DE SERVIÇOS
+   ============================================ */
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-item {
+  display: grid;
+  grid-template-columns: 80px 1fr 60px;
+  gap: 40px;
+  align-items: center;
+  padding: 32px 0;
+  border-top: 1px solid var(--concrete-dark);
+  transition: padding 0.4s var(--ease), background 0.4s var(--ease);
+  cursor: pointer;
+  position: relative;
+}
+
+.service-item:last-child {
+  border-bottom: 1px solid var(--concrete-dark);
+}
+
+.service-item:hover {
+  padding-left: 24px;
+  padding-right: 24px;
+  background: var(--paper);
+}
+
+.service-num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--gray-500);
+}
+
+.service-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2.5vw, 30px);
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.service-content p {
+  font-size: 15px;
+  color: var(--gray-700);
+  max-width: 70ch;
+  line-height: 1.55;
+}
+
+.service-arrow {
+  font-size: 24px;
+  color: var(--gray-500);
+  text-align: right;
+  transition: transform 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.service-item:hover .service-arrow {
+  transform: translateX(8px);
+  color: var(--black);
+}
+
+@media (max-width: 700px) {
+  .service-item {
+    grid-template-columns: 60px 1fr 30px;
+    gap: 16px;
+    padding: 24px 0;
+  }
+  .service-item:hover {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+/* ============================================
+   ETAPAS DO PROJETO
+   ============================================ */
+
+.etapas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.etapa {
+  padding-top: 32px;
+  border-top: 2px solid var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.etapa-num {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6vw, 80px);
+  line-height: 1;
+  color: var(--white);
+}
+
+.etapa h3 {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.8vw, 22px);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--white);
+}
+
+.etapa p {
+  font-size: 14px;
+  color: var(--concrete);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .etapas-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .etapas-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   CTA BLOCK (compartilhado)
+   ============================================ */
+
+.cta-block {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px;
+  align-items: end;
+}
+
+.cta-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+
+.cta-content p {
+  font-size: 17px;
+  color: var(--gray-700);
+  max-width: 50ch;
+}
+
+.cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cta-block .btn-outline {
+  border-color: var(--black);
+  color: var(--black);
+}
+
+.cta-block .btn-outline:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+@media (max-width: 800px) {
+  .cta-block {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .cta-actions { flex-direction: row; flex-wrap: wrap; }
+}
